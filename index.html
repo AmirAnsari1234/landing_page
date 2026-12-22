@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      min-height: 100vh;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 10%;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .hero {
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(40px, 7vw, 70px);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 18px;
+      max-width: 550px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background: #38bdf8;
+      color: #0f172a;
+      padding: 14px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">MyProject.</div>
+    <a href="mailto:hello@example.com">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Build Something <span>Amazing.</span></h1>
+    <p>
+      Welcome to my first website deployed on Vercel.
+      This is a simple landing page built with HTML and CSS.
+    </p>
+    <a href="mailto:hello@example.com" class="btn">
+      Get Started
+    </a>
+  </section>
+
+  <footer>
+    © 2026 MyProject. All rights reserved.
+  </footer>
+
+</body>
+</html>
